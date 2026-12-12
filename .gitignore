@@ -6,3 +6,6 @@ coverage/
 *.log
 .env*
 !.env.example
+
+# Raw WhatsApp exports dropped into public/ (story photos live in src/assets/story)
+public/WhatsApp*

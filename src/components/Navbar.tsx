@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { Menu, X, Compass, MapPin, Sparkles, Phone, CalendarDays, Share2 } from 'lucide-react';
+import { Menu, X, Compass, MapPin, Sparkles, Phone, CalendarDays, Share2, BookOpen } from 'lucide-react';
 
 interface NavbarProps {
   activeTab: string;
@@ -29,6 +29,7 @@ export default function Navbar({ activeTab, setActiveTab, onPlanTripClick }: Nav
     { id: 'destinations', label: 'Destinations', icon: MapPin },
     { id: 'experiences', label: 'Experiences', icon: Sparkles },
     { id: 'tours', label: 'Tour Package', icon: CalendarDays },
+    { id: 'story', label: 'Our Story', icon: BookOpen },
     { id: 'contact', label: 'Contact', icon: Phone },
   ];
 

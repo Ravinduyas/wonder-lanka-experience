@@ -13,7 +13,8 @@ import GalleryLightbox from './components/GalleryLightbox';
 import GuestGalleryCarousel from './components/GuestGalleryCarousel';
 import FAQs from './components/FAQs';
 import FloatingWhatsApp from './components/FloatingWhatsApp';
-import travelPartnerImg from './assets/images/srilanka_travel_partner_1781774434830.jpg';
+import StorySection from './components/StorySection';
+import travelPartnerImg from './assets/story/08-river-coconuts.jpeg';
 import culturalHero from './assets/images/srilanka_cultural_hero_1781713945959.jpg';
 import teaEstate from './assets/images/srilanka_tea_estate_1781713963590.jpg';
 import beachHero from './assets/images/srilanka_beach_1781713979894.jpg';
@@ -160,7 +161,7 @@ export default function App() {
                             src={travelPartnerImg}
                             alt="Gayan Waruna - Owner of Wonder Lanka Experience"
                             referrerPolicy="no-referrer"
-                            className="w-full h-auto aspect-[4/5] object-cover rounded-2xl grayscale-[20%] group-hover:grayscale-0 transition-all duration-700"
+                            className="w-full h-auto aspect-[4/5] object-cover object-[center_30%] rounded-2xl transition-transform duration-700 group-hover:scale-[1.02]"
                           />
                           
                           {/* Rich Floating Portrait Badge */}
@@ -742,6 +743,24 @@ export default function App() {
               <ToursSection
                 preSelectedInquiryName={inquiryData?.tourType || ''}
                 onPlanTripInquire={handleCustomBuilderForwarding}
+              />
+            </motion.div>
+          )}
+
+          {activeTab === 'story' && (
+            <motion.div
+              key="story"
+              initial={{ opacity: 0, y: 15 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0 }}
+              transition={{ duration: 0.35 }}
+            >
+              <StorySection
+                onPlanTrip={handlePlanTripClick}
+                onContact={() => {
+                  setActiveTab('contact');
+                  window.scrollTo({ top: 0, behavior: 'smooth' });
+                }}
               />
             </motion.div>
           )}

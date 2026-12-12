@@ -67,6 +67,11 @@ export default function Footer({ setActiveTab }: FooterProps) {
                 </button>
               </li>
               <li>
+                <button onClick={() => handleLinkClick('story')} className="hover:text-amber-400 transition-colors pointer-events-auto cursor-pointer">
+                  Our Story
+                </button>
+              </li>
+              <li>
                 <button onClick={() => handleLinkClick('contact')} className="hover:text-amber-400 transition-colors pointer-events-auto cursor-pointer">
                   Contact & Location
                 </button>
