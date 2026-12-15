@@ -2,10 +2,10 @@ import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Compass, Search, Calendar, ChevronRight, Sparkles, MapPin } from 'lucide-react';
 
-import culturalHero from '../assets/images/srilanka_cultural_hero_1781713945959.jpg';
-import teaEstate from '../assets/images/srilanka_tea_estate_1781713963590.jpg';
-import beachHero from '../assets/images/srilanka_beach_1781713979894.jpg';
-import wildlifeHero from '../assets/images/srilanka_wildlife_1781713996120.jpg';
+import culturalHero from '../assets/places/sigiriya.jpg';
+import teaEstate from '../assets/places/tea-hills-haputale.jpg';
+import beachHero from '../assets/places/mirissa-beach.jpg';
+import wildlifeHero from '../assets/places/sri-lankan-elephants.jpg';
 
 interface HeroProps {
   onExploreTours: () => void;
@@ -22,7 +22,7 @@ const slides = [
   {
     image: teaEstate,
     title: 'Breathe highland air',
-    subtitle: 'Pass through mist-veiled tea estates and dramatic mountains in Ella.'
+    subtitle: 'Wander through mist-veiled tea estates in the hills around Ella and Haputale.'
   },
   {
     image: beachHero,
@@ -32,7 +32,7 @@ const slides = [
   {
     image: wildlifeHero,
     title: 'Discover exotic wildlife',
-    subtitle: 'Meet wild herds of elephants and elusive leopards inside Yala National Park.'
+    subtitle: 'Meet wild elephants and elusive leopards in Sri Lanka’s national parks.'
   }
 ];
 

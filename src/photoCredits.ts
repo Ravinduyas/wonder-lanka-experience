@@ -18,6 +18,7 @@ export const photoCredits: PhotoCredit[] = [
   { subject: 'Galle Fort lighthouse', author: 'A.Savin', ...FAL, file: 'SL_Galle_Fort_asv2020-01_img24.jpg' },
   { subject: 'Ruwanwelisaya, Anuradhapura', author: 'A.Savin', ...FAL, file: 'SL_Anuradhapura_asv2020-01_img11_Ruwanwelisaya_Stupa.jpg' },
   { subject: 'Mirissa beach', author: 'Ji-Elle', ...BYSA3, file: 'Mirissa-Plage_(3).jpg' },
+  { subject: 'Sri Lankan tusker elephant', author: 'Sumudusoyza007', ...BYSA4, file: 'Tuskers_of_Sri_Lanka.jpg' },
   { subject: 'Sri Lankan leopard', author: 'Charles J. Sharp', ...BYSA4, file: 'Sri_Lankan_leopard_(Panthera_pardus_kotiya)_female_5.jpg' },
   { subject: 'Bentota beach', author: 'Vincent van Zeijst', ...BYSA3, file: 'Sri_Lanka,_Bentota,_beach_(2).JPG' },
   { subject: 'Tea plantation, Haputale', author: 'Adbar', ...BYSA3, file: 'Tea_plantation_Haputale.jpg' },
