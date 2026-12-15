@@ -1,9 +1,20 @@
 import { Destination, Tour, Experience, BlogPost, FAQItem } from './types';
-import sigiriyaImg from './assets/images/srilanka_cultural_hero_1781713945959.jpg';
-import ellaBridgeImg from './assets/images/guest_ella_bridge_1781777061231.jpg';
+import sigiriyaImg from './assets/places/sigiriya.jpg';
+import ellaBridgeImg from './assets/story/04-nine-arch-bridge.jpeg';
 import coastImg from './assets/images/srilanka_beach_1781713979894.jpg';
-import ancientRuinsImg from './assets/images/guest_temple_galle_1781777090700.jpg';
-import hikingImg from './assets/images/guest_tea_hills_1781777106908.jpg';
+import hikingImg from './assets/story/07-rock-summit.jpeg';
+import safariRealImg from './assets/story/05-safari-jeep-elephants.jpeg';
+import teaRealImg from './assets/story/03-tea-plucking.jpeg';
+import kandyImg from './assets/places/kandy-temple-of-the-tooth.jpg';
+import nuwaraEliyaImg from './assets/places/nuwara-eliya.jpg';
+import galleImg from './assets/places/galle-lighthouse.jpg';
+import mirissaImg from './assets/places/mirissa-beach.jpg';
+import yalaImg from './assets/places/yala-leopard.jpg';
+import bentotaImg from './assets/places/bentota-beach.jpg';
+import arugamBayImg from './assets/places/arugam-bay.jpg';
+import polonnaruwaImg from './assets/places/polonnaruwa-vatadage.jpg';
+import anuradhapuraImg from './assets/places/anuradhapura-ruwanwelisaya.jpg';
+import riceCurryImg from './assets/places/rice-and-curry.jpg';
 
 export const destinations: Destination[] = [
   {
@@ -36,7 +47,7 @@ export const destinations: Destination[] = [
     id: 'kandy',
     name: 'Kandy (The Sacred Hill Capital)',
     overview: 'Nestled amidst lush hills and beautiful tea estates, Kandy was the last royal capital of Sri Lanka. Home to the sacred Temple of the Tooth Relic, this cultural heartland is famous for the Kandy Lake, serene botanical gardens, and the annual Esala Perahera festival.',
-    image: 'https://images.unsplash.com/photo-1546708973-b339540b5162?auto=format&fit=crop&q=80&w=1200',
+    image: kandyImg,
     bestTime: 'December to April (Cool and dry hills)',
     attractions: [
       'The Temple of the Sacred Tooth Relic (Sri Dalada Maligawa)',
@@ -88,7 +99,7 @@ export const destinations: Destination[] = [
     id: 'nuwara-eliya',
     name: 'Nuwara Eliya (Little England)',
     overview: 'Often called "Little England" for its colonial-era cottages, Tudor-style hotels, manicured golf courses, and cool highland climate. It sits at over 1,800 meters elevation, engulfed by endless carpets of mist-veiled, world-renowned Ceylon tea estates.',
-    image: 'https://images.unsplash.com/photo-1543731068-7e0f5beff43a?auto=format&fit=crop&q=80&w=1200',
+    image: nuwaraEliyaImg,
     bestTime: 'February to April (Lush blooming, minimal frost and rain)',
     attractions: [
       'Gregory Lake and beautiful Victoria Park',
@@ -113,7 +124,7 @@ export const destinations: Destination[] = [
     id: 'galle',
     name: 'Galle (The Historic Fortified Fort)',
     overview: 'An elegant coastal fort city founded by Portuguese colonists and heavily fortified by the Dutch in the 17th century. Gallen Fort is a living UNESCO World Heritage site blending colonial European architecture, tropical foliage, and charming ocean-side ramparts.',
-    image: 'https://images.unsplash.com/photo-1586861635167-e5223aadc9fe?auto=format&fit=crop&q=80&w=1200',
+    image: galleImg,
     bestTime: 'December to April (Sunswept ocean days, calm seas)',
     attractions: [
       'Galle Dutch Fort and historic white Lighthouse',
@@ -139,7 +150,7 @@ export const destinations: Destination[] = [
     id: 'mirissa',
     name: 'Mirissa (The Sun-Drenched Bay)',
     overview: 'Mirissa is a pristine tropical crescent beach flanked by swaying coconut palms and crystal waters. Renowned as one of the best locations in the world for whale watching, it translates a chilled beach vibe mixed with trendy nightlife and local surf breaks.',
-    image: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&q=80&w=1200',
+    image: mirissaImg,
     bestTime: 'November to April (Calm seas for blue whale boat tours)',
     attractions: [
       'The highly-instagrammed Coconut Tree Hill',
@@ -164,7 +175,7 @@ export const destinations: Destination[] = [
     id: 'yala',
     name: 'Yala National Park (Leopard Sanctuary)',
     overview: 'Sri Lanka’s most premier wildlife sanctuary, bordering the Indian Ocean. Yala boasts a high density of Sri Lankan leopards, alongside magnificent herds of wild elephants, sloth bears, spotted deer, wild boars, and a dizzying array of tropical birds.',
-    image: 'https://images.unsplash.com/photo-1581888227599-779811939961?auto=format&fit=crop&q=80&w=1200',
+    image: yalaImg,
     bestTime: 'February to June (Dry season, wildlife aggregates around watering holes)',
     attractions: [
       'Yala National Park Safari Blocks',
@@ -189,7 +200,7 @@ export const destinations: Destination[] = [
     id: 'bentota',
     name: 'Bentota (The Golden Ribbon)',
     overview: 'A premium beach resort town famous for its sparkling broad beaches, high-end botanical structures, and extreme water sports. It rests on a unique peninsula between the turquoise Indian Ocean and the tranquil Bentota River.',
-    image: 'https://images.unsplash.com/photo-1473186578172-c141e6798cf4?auto=format&fit=crop&q=80&w=1200',
+    image: bentotaImg,
     bestTime: 'November to April (Perfect wind and sea conditions)',
     attractions: [
       'Broad Golden Bentota Beach',
@@ -214,7 +225,7 @@ export const destinations: Destination[] = [
     id: 'arugam-bay',
     name: 'Arugam Bay (The Surf Haven)',
     overview: 'A worldwide surfing mecca situated on the dry southeast coast. Arugam Bay is a crescent of soft sand and epic point breaks, known for its bohemian lifestyle, beachfront hostels, and wild elephants roaming the nearby scrubs.',
-    image: 'https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&q=80&w=1200',
+    image: arugamBayImg,
     bestTime: 'May to September (Epic southwest monsoon swells feed world-class rights)',
     attractions: [
       'Main Point, Whiskey Point, and Peanut Farm surf breaks',
@@ -263,7 +274,7 @@ export const destinations: Destination[] = [
     id: 'polonnaruwa',
     name: 'Polonnaruwa (The Medieval Kingdom)',
     overview: 'The secondary royal capital of Sri Lanka, flourishing between the 11th and 13th centuries. A meticulously preserved archaeological park, it features colossal stone carvings, colossal circular relic houses, and massive artificial inland reservoirs.',
-    image: ancientRuinsImg,
+    image: polonnaruwaImg,
     bestTime: 'December to March (Minimal rains, cooler afternoons)',
     attractions: [
       'The majestic ancient Vatadage (circular structure with stone Buddhas)',
@@ -288,7 +299,7 @@ export const destinations: Destination[] = [
     id: 'anuradhapura',
     name: 'Anuradhapura (The Sacred Cradle)',
     overview: 'As Sri Lanka’s first capital, established in the 4th century BC, Anuradhapura is one of the oldest continuously inhabited cities in the world. It is the majestic cradle of Sri Lankan Buddhism, hosting immense dome-like stupas, holy monasteries, and the sacred Maha Bodhi Tree.',
-    image: 'https://images.unsplash.com/photo-1565008447742-97f6f38c985c?auto=format&fit=crop&q=80&w=1200',
+    image: anuradhapuraImg,
     bestTime: 'December to March (Clear, dry weather to cycle and explore)',
     attractions: [
       'Jaya Sri Maha Bodhi (the oldest documented human-planted tree, over 2,300 years old)',
@@ -355,7 +366,7 @@ export const experiences: Experience[] = [
     title: 'Big Game Safari & Bush Camps',
     category: 'Wildlife',
     description: 'Immerse yourself in legendary jungle landscapes. Trace roaring leopards over rocky outcrops in Yala, observe gargantuan elephant gatherings in Minneriya, or trace lazy sloth bears in Wilpattu.',
-    image: 'https://images.unsplash.com/photo-1547407139-3c921a66005c?auto=format&fit=crop&q=80&w=800',
+    image: safariRealImg,
     activities: [
       'Private 4x4 evening safaris led by expert wildlife naturalists',
       'Glamping in ultra-luxury, custom bush tents under starry skies',
@@ -393,7 +404,7 @@ export const experiences: Experience[] = [
     title: 'Ancient Temples & Sacred Rituals',
     category: 'Cultural',
     description: 'Journey back 2,500 years into deep-rooted spirituality. Visit architectural wonders, massive brick dome stupas, and witness vibrant temple ceremonies filled with drumming, oil lamps, and incense.',
-    image: 'https://images.unsplash.com/photo-1565008447742-97f6f38c985c?auto=format&fit=crop&q=80&w=800',
+    image: anuradhapuraImg,
     activities: [
       'Experiencing the incense-scented puja chanting at Kandy’s Temple of the Tooth Relic',
       'Wandering the sacred, ancient monasteries of Anuradhapura and Polonnaruwa',
@@ -412,7 +423,7 @@ export const experiences: Experience[] = [
     title: 'Village Culture & Heritage Culinary',
     category: 'Cultural',
     description: 'Connect authentically with local hearts. Share meals in rural farmhouses, paddle across lotus-covered lakes, and learn the intricate art of Sri Lankan spice roasting from generational village cooks.',
-    image: 'https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e?auto=format&fit=crop&q=80&w=800',
+    image: riceCurryImg,
     activities: [
       'Traditional catamaran boat rides on lotus lakes to organic family farms',
       'Authentic clay-pot rice and curry culinary masterclasses',
@@ -431,7 +442,7 @@ export const experiences: Experience[] = [
     title: 'Tea Estates & Scenic Rail',
     category: 'Nature',
     description: 'Discover the story behind your morning cup. Wander through emerald-green valleys of tea, learn the art of hand-plucking tea leaves, and ride the classic old-world train through mist-laden mountain passes.',
-    image: 'https://images.unsplash.com/photo-1555899434-94d1368aa7af?auto=format&fit=crop&q=80&w=800',
+    image: teaRealImg,
     activities: [
       'Plucking fresh tea leaves alongside estate ladies wearing colorful sarees',
       'Private reserve tastings of highly prized, hand-rolled White Silver Tip tea',
@@ -625,7 +636,7 @@ export const blogPosts: BlogPost[] = [
     date: 'June 12, 2026',
     readTime: '6 min read',
     author: 'Pradeep Silva (Local Expert)',
-    image: 'https://images.unsplash.com/photo-1546708973-b339540b5162?auto=format&fit=crop&q=80&w=800'
+    image: ellaBridgeImg
   },
   {
     id: 'blog2',
@@ -645,7 +656,7 @@ export const blogPosts: BlogPost[] = [
     date: 'April 15, 2026',
     readTime: '8 min read',
     author: 'Chef Kumara Bandara',
-    image: 'https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e?auto=format&fit=crop&q=80&w=800'
+    image: riceCurryImg
   }
 ];
 

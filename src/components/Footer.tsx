@@ -1,4 +1,5 @@
 import { Mail, Phone, MapPin, Facebook, Instagram, MessageCircle } from 'lucide-react';
+import { photoCredits, commonsUrl } from '../photoCredits';
 
 interface FooterProps {
   setActiveTab: (tab: string) => void;
@@ -110,6 +111,24 @@ export default function Footer({ setActiveTab }: FooterProps) {
             Experience crafted by <strong className="font-bold text-neutral-400">StudioColart</strong> · Platform powered by <strong className="font-bold text-neutral-400">Grobern</strong>
           </p>
         </div>
+
+        <details className="mt-6 text-[11px] text-neutral-500 group">
+          <summary className="cursor-pointer select-none hover:text-neutral-400 transition-colors w-fit">
+            Photo credits
+          </summary>
+          <p className="mt-3 mb-2">
+            Trip photos are our own. Place photos are from Wikimedia Commons, used under the licences below.
+          </p>
+          <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-1">
+            {photoCredits.map((c) => (
+              <li key={c.file}>
+                <a href={commonsUrl(c.file)} target="_blank" rel="noopener noreferrer" className="hover:underline">{c.subject}</a>
+                {' · '}{c.author}{' · '}
+                <a href={c.licenceUrl} target="_blank" rel="noopener noreferrer" className="hover:underline">{c.licence}</a>
+              </li>
+            ))}
+          </ul>
+        </details>
       </div>
     </footer>
   );

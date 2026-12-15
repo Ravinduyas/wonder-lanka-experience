@@ -15,13 +15,16 @@ import FAQs from './components/FAQs';
 import FloatingWhatsApp from './components/FloatingWhatsApp';
 import StorySection from './components/StorySection';
 import travelPartnerImg from './assets/story/08-river-coconuts.jpeg';
-import culturalHero from './assets/images/srilanka_cultural_hero_1781713945959.jpg';
-import teaEstate from './assets/images/srilanka_tea_estate_1781713963590.jpg';
-import beachHero from './assets/images/srilanka_beach_1781713979894.jpg';
-import wildlifeHero from './assets/images/srilanka_wildlife_1781713996120.jpg';
+import culturalHero from './assets/places/sigiriya.jpg';
+import teaEstate from './assets/story/04-nine-arch-bridge.jpeg';
+import beachHero from './assets/places/mirissa-beach.jpg';
+import wildlifeHero from './assets/places/yala-leopard.jpg';
 import { Destination } from './types';
 import { destinations } from './data';
 import { X, Calendar as CalendarIcon, Clock, Check } from 'lucide-react';
+import kandyImg from './assets/places/kandy-temple-of-the-tooth.jpg';
+import galleImg from './assets/places/galle-lighthouse.jpg';
+import teaHillsImg from './assets/places/tea-hills-haputale.jpg';
 
 export default function App() {
   const [activeTab, setActiveTab] = useState('home');
@@ -325,7 +328,7 @@ export default function App() {
                     >
                       <img
                         src={teaEstate}
-                        alt="Ella Tea Plantations"
+                        alt="Nine Arch Bridge, Ella"
                         referrerPolicy="no-referrer"
                         className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-out"
                       />
@@ -371,7 +374,7 @@ export default function App() {
                         src={wildlifeHero}
                         alt="Yala Leopard Safari"
                         referrerPolicy="no-referrer"
-                        className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-out"
+                        className="w-full h-full object-cover object-[center_55%] group-hover:scale-[1.03] transition-transform duration-700 ease-out"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-neutral-950/90 via-neutral-950/20 to-transparent" />
                       <div className="absolute bottom-5 left-5 right-5 p-1">
@@ -390,7 +393,7 @@ export default function App() {
                       data-reveal className="theme-dark group cursor-pointer rounded-[24px] overflow-hidden shadow-md bg-neutral-900 border border-neutral-200/20 relative md:col-start-3 md:row-start-2 h-[220px] md:h-[296px] transition-all duration-300 hover:shadow-xl"
                     >
                       <img
-                        src="https://images.unsplash.com/photo-1586861635167-e5223aadc9fe?auto=format&fit=crop&q=80&w=1200"
+                        src={galleImg}
                         alt="Galle Dutch Fort"
                         referrerPolicy="no-referrer"
                         className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-out"
@@ -412,7 +415,7 @@ export default function App() {
                       data-reveal className="theme-dark group cursor-pointer rounded-[24px] overflow-hidden shadow-md bg-neutral-900 border border-neutral-200/20 relative md:col-start-1 md:row-start-3 h-[220px] md:h-[296px] transition-all duration-300 hover:shadow-xl"
                     >
                       <img
-                        src="https://images.unsplash.com/photo-1546708973-b339540b5162?auto=format&fit=crop&q=80&w=1200"
+                        src={kandyImg}
                         alt="Kandy Sacred Capital"
                         referrerPolicy="no-referrer"
                         className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-out"
@@ -661,7 +664,7 @@ export default function App() {
               <div id="final-cta" className="relative py-24 bg-gradient-to-br from-emerald-950 to-neutral-950 overflow-hidden text-center border-t border-emerald-900/30">
                 <div className="absolute inset-0 opacity-15 pointer-events-none">
                   <img
-                    src="https://images.unsplash.com/photo-1543731068-7e0f5beff43a?auto=format&fit=crop&q=80&w=1200"
+                    src={teaHillsImg}
                     alt="Ceylon tea estates"
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover filter blur-sm"

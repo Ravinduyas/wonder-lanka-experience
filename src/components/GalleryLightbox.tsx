@@ -1,8 +1,12 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { ZoomIn, X, ChevronLeft, ChevronRight, Camera } from 'lucide-react';
-import sigiriyaImg from '../assets/images/srilanka_cultural_hero_1781713945959.jpg';
-import ellaBridgeImg from '../assets/images/guest_ella_bridge_1781777061231.jpg';
+import sigiriyaImg from '../assets/places/sigiriya.jpg';
+import ellaBridgeImg from '../assets/story/04-nine-arch-bridge.jpeg';
+import mirissaImg from '../assets/places/mirissa-beach.jpg';
+import leopardImg from '../assets/places/yala-leopard.jpg';
+import teaHillsImg from '../assets/places/tea-hills-haputale.jpg';
+import galleLighthouseImg from '../assets/places/galle-lighthouse.jpg';
 
 const galleryItems = [
   {
@@ -16,24 +20,24 @@ const galleryItems = [
     caption: 'Marvel at 19th-century colonial railway engineering, where vintage trains run above tea leaves.'
   },
   {
-    image: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&q=80&w=1200',
+    image: mirissaImg,
     title: 'Cobalt Palm Bays in Mirissa',
     caption: 'Unwind under the tropical breeze of coconut palms on gold-sand ocean beaches of Southern Sri Lanka.'
   },
   {
-    image: 'https://images.unsplash.com/photo-1581888227599-779811939961?auto=format&fit=crop&q=80&w=1200',
+    image: leopardImg,
     title: 'Wild Leopard of Yala Wilderness',
     caption: 'Yala has the highest leopard population density in the world, living adjacent to coastal salt pans.'
   },
   {
-    image: 'https://images.unsplash.com/photo-1543731068-7e0f5beff43a?auto=format&fit=crop&q=80&w=1200',
-    title: 'Terraced Tea Hills in Nuwara Eliya',
-    caption: 'Generations of Ceylon ladies pluck rare golden tips on the hills of Little England.'
+    image: teaHillsImg,
+    title: 'Terraced Tea Hills of Haputale',
+    caption: 'Emerald tea terraces roll along the misty ridges of Haputale in the central highlands.'
   },
   {
-    image: 'https://images.unsplash.com/photo-1473186578172-c141e6798cf4?auto=format&fit=crop&q=80&w=1200',
+    image: galleLighthouseImg,
     title: 'Tropical Colonial Galle Lighthouse',
-    caption: 'Built by Dutch soldiers on stone ramparts, Galle Fort lighthouse shines on shipping channels.'
+    caption: 'Standing on the Dutch-era ramparts of Galle Fort, the lighthouse has watched over the southern sea since 1939.'
   }
 ];
 

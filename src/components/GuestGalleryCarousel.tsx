@@ -1,77 +1,90 @@
 import { useState, useRef } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { ChevronLeft, ChevronRight, MapPin, Quote, Sparkles, X, MessageSquare, Heart } from 'lucide-react';
+import { ChevronLeft, ChevronRight, MapPin, Sparkles, X, MessageSquare, Heart } from 'lucide-react';
 
-import guestSafariHappy from '../assets/images/guest_safari_happy_1781777043152.jpg';
-import guestEllaBridge from '../assets/images/guest_ella_bridge_1781777061231.jpg';
-import guestMirissaBeach from '../assets/images/guest_mirissa_beach_1781777075256.jpg';
-import guestTempleGalle from '../assets/images/guest_temple_galle_1781777090700.jpg';
-import guestTeaHills from '../assets/images/guest_tea_hills_1781777106908.jpg';
+import welcomePickup from '../assets/story/01-welcome-pickup.jpeg';
+import roadsideCoconut from '../assets/story/02-roadside-king-coconut.jpeg';
+import teaPlucking from '../assets/story/03-tea-plucking.jpeg';
+import nineArchBridge from '../assets/story/04-nine-arch-bridge.jpeg';
+import safariJeep from '../assets/story/05-safari-jeep-elephants.jpeg';
+import elephantLake from '../assets/story/06-elephant-by-the-lake.jpeg';
+import rockSummit from '../assets/story/07-rock-summit.jpeg';
+import riverCoconuts from '../assets/story/08-river-coconuts.jpeg';
+import stiltFishing from '../assets/story/09-stilt-fishing.jpeg';
+import sunsetTerrace from '../assets/story/10-sunset-terrace.jpeg';
 
+// Real photos from real Wonder Lanka trips. Guests are not named and no quotes are put in their mouths.
 const guestPhotos = [
   {
-    image: guestSafariHappy,
-    title: 'Safari Thrills',
-    location: 'Yala National Park',
-    story: '“We saw three different leopards on our sunrise drive! Absolute dream come true. The private naturalist guide provided by Wonder Lanka was extremely knowledgeable. Highly recommended!”',
-    guests: 'Emma & Clara',
-    country: 'Sweden 🇸🇪',
-    activity: 'Elephant & Leopard Safari'
-  },
-  {
-    image: guestEllaBridge,
-    title: 'Bridge Walkers',
+    image: nineArchBridge,
+    title: 'Under the Nine Arches',
     location: 'Nine Arch Bridge, Ella',
-    story: '“Timing the blue vintage train passing right under us was magical. Walking along the misty rails surrounded by endless green tea fields is an experience we will carry forever.”',
-    guests: 'The Miller Family',
-    country: 'Germany 🇩🇪',
-    activity: 'Scenic Train Odyssey'
+    story: 'A jungle path down to the foot of the Nine Arch Bridge, the classic hill-country stop, with time to wait for the blue train to roll across.',
+    activity: 'Hill Country & Scenic Rail',
   },
   {
-    image: guestMirissaBeach,
-    title: 'Coconut Sunset',
-    location: 'Secret Beach, Mirissa',
-    story: '“Drinking freshly plucked coconut water on gold-sand bays while watching the crimson sun melt into the Indian Ocean. Every beach recommended by WL was a pristine paradise.”',
-    guests: 'Leo & Sasha',
-    country: 'Canada 🇨🇦',
-    activity: 'Tropical Coastline Relaxation'
+    image: safariJeep,
+    title: 'Elephants on the Track',
+    location: 'National park safari',
+    story: 'An open jeep, a dusty track and a herd of wild elephants crossing right beside the vehicle. Everyone leaned out for the shot.',
+    activity: 'Wildlife Safari',
   },
   {
-    image: guestTempleGalle,
-    title: 'Ancient Wonders',
-    location: 'Polonnaruwa Vatadage',
-    story: '“Marveling at 1000-year-old sacred stone stupas and beautifully carved Moonstones in total peace. Wonder Lanka handled the entrance passes and travel logistics flawlessly.”',
-    guests: 'Jack & Chloe',
-    country: 'Australia 🇦🇺',
-    activity: 'Heritage & Sacred Monuments Tour'
+    image: teaPlucking,
+    title: 'Two Leaves and a Bud',
+    location: 'Tea plantation, hill country',
+    story: 'Picker caps on and fresh tea leaves in hand: our guests tried plucking tea the traditional way on a hill-country estate.',
+    activity: 'Tea Estate Experience',
   },
   {
-    image: guestTeaHills,
-    title: 'Emerald Terraces',
-    location: 'Tea Valleys, Nuwara Eliya',
-    story: '“Surrounded by fresh tea fragrance right in the cool misty central mountains. The luxury bungalow we stayed in had breathtaking views overlooking colonial brick hearths.”',
-    guests: 'The Robertsons',
-    country: 'United Kingdom 🇬🇧',
-    activity: 'High-Grown Tea Estate Experience'
+    image: stiltFishing,
+    title: 'Balancing Above the Surf',
+    location: 'South coast',
+    story: 'Climbing onto a fisherman’s stilt with the surf rushing underneath. Harder than it looks, and a lot of laughs from the beach.',
+    activity: 'Coastal Culture',
   },
   {
-    image: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&q=80&w=800',
-    title: 'Tranquil Palms',
-    location: 'South Coast Lagoon',
-    story: '“We booked active surfing sessions but fell in love with lazy late afternoons walking under palm trees, listening to the waves. Truly a tranquil rejuvenate trip.”',
-    guests: 'Nate & Maya',
-    country: 'United States 🇺🇸',
-    activity: 'Sunset Lagoon Paddle'
+    image: rockSummit,
+    title: 'On Top of the Rock',
+    location: 'Rock summit, inland hills',
+    story: 'A barefoot scramble to the top of a granite rock and a view of green hills rolling all the way to the horizon.',
+    activity: 'Hiking & Viewpoints',
   },
   {
-    image: 'https://images.unsplash.com/photo-1581888227599-779811939961?auto=format&fit=crop&q=80&w=800',
-    title: 'Wild Leopard Chase',
-    location: 'Yala Wilderness Camp',
-    story: '“Sleeping in luxurious custom glamping tents with five-star service in the deep forest. Hearing wildlife noises and having dinner under a blanket of cosmic stars.”',
-    guests: 'Hiroshi & Ryu',
-    country: 'Japan 🇯🇵',
-    activity: 'Wildlife Glamping Safari'
-  }
+    image: roadsideCoconut,
+    title: 'King Coconut Stop',
+    location: 'On the road',
+    story: 'An unplanned roadside break for golden king coconuts, drunk straight from the shell and then scooped clean.',
+    activity: 'Private Chauffeured Tour',
+  },
+  {
+    image: elephantLake,
+    title: 'Lakeside Giant',
+    location: 'National park safari',
+    story: 'A wild elephant grazing on the lakeshore grassland, close enough to hear it pulling up the grass.',
+    activity: 'Wildlife Safari',
+  },
+  {
+    image: welcomePickup,
+    title: 'Day One Smiles',
+    location: 'Pickup',
+    story: 'Bags in the car and the first selfie of the trip. From here the same driver-guide stays with the group all the way.',
+    activity: 'Private Chauffeured Tour',
+  },
+  {
+    image: riverCoconuts,
+    title: 'River Break',
+    location: 'Forest river',
+    story: 'A cool dip in a forest river after the climb, with king coconuts ready on the bank.',
+    activity: 'Nature & Hiking',
+  },
+  {
+    image: sunsetTerrace,
+    title: 'Golden Hour Terrace',
+    location: 'Hilltop hotel',
+    story: 'The end of a long day: a hilltop terrace, the menu in hand and the sun going down over the forest.',
+    activity: 'Handpicked Stays',
+  },
 ];
 
 export default function GuestGalleryCarousel() {
@@ -100,7 +113,7 @@ export default function GuestGalleryCarousel() {
             Wonder Lanka Guest Gallery
           </h3>
           <p className="text-neutral-400 text-xs sm:text-sm">
-            Genuine moments of joy shared by our travelers. Click any guest card to read their travel diary.
+            Real moments from real trips with Wonder Lanka, shared by our travellers. Tap a photo to see the story behind it.
           </p>
         </div>
 
@@ -111,8 +124,8 @@ export default function GuestGalleryCarousel() {
           <div className="grid grid-cols-2 md:grid-cols-5 gap-4 overflow-hidden">
             {guestPhotos.slice(startIndex, startIndex + 5).map((item, idx) => (
               <motion.div
-                key={item.guests + '-' + idx}
-                layoutId={`gallery-card-${item.guests}`}
+                key={item.title + '-' + idx}
+                layoutId={`gallery-card-${item.title}`}
                 onClick={() => setSelectedGuest(item)}
                 className="group cursor-pointer bg-white p-3 rounded-2xl shadow-xl transition-all duration-300 hover:scale-[1.03] hover:-translate-y-1 flex flex-col items-center"
               >
@@ -125,17 +138,12 @@ export default function GuestGalleryCarousel() {
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
                   />
                   
-                  {/* Rating or micro banner overlay */}
-                  <div className="absolute top-2 right-2 bg-neutral-900/80 backdrop-blur-md px-2 py-0.5 rounded-full text-[8px] font-mono text-amber-400 border border-neutral-800 flex items-center space-x-1">
-                    <span>★</span>
-                    <span>5.0</span>
-                  </div>
                 </div>
 
                 {/* Micro info bar under white frame */}
                 <div className="w-full pt-3 text-center">
                   <p className="text-[11px] font-serif font-extrabold text-stone-900 tracking-tight block truncate">
-                    {item.guests}
+                    {item.title}
                   </p>
                   <p className="text-[9px] font-mono text-[#8A6A3B] uppercase tracking-wider block truncate">
                     {item.location}
@@ -218,31 +226,17 @@ export default function GuestGalleryCarousel() {
                       </div>
                     </div>
                     
-                    <div className="text-center pt-2">
-                      <span className="text-[10px] font-mono text-amber-500 tracking-wider bg-amber-500/10 px-2.5 py-0.5 rounded-full border border-amber-500/20">
-                        Verified Travel-Client
-                      </span>
-                    </div>
                   </div>
 
                   {/* Info Diary Text */}
                   <div className="sm:col-span-7 flex flex-col justify-between space-y-4">
                     <div className="space-y-3">
-                      <div className="flex items-center space-x-1 text-amber-400 text-xs font-mono">
-                        <span>★</span>
-                        <span>★</span>
-                        <span>★</span>
-                        <span>★</span>
-                        <span>★</span>
-                        <span className="text-neutral-500 ml-1.5">(Rated 5.0 / 5.0)</span>
-                      </div>
+                      <p className="text-[10px] font-mono uppercase tracking-widest text-amber-500 font-bold">Real Wonder Lanka trip</p>
 
                       <h4 className="text-xl sm:text-2xl font-serif font-extrabold text-neutral-50 tracking-tight leading-none">
-                        {selectedGuest.guests}
+                        {selectedGuest.title}
                       </h4>
                       <div className="flex items-center space-x-2 text-xs text-neutral-450 text-neutral-400 font-sans">
-                        <span className="text-[#8A6A3B] font-semibold">{selectedGuest.country}</span>
-                        <span>•</span>
                         <span className="flex items-center gap-1">
                           <MapPin className="w-3.5 h-3.5 text-[#16B1BC]" />
                           {selectedGuest.location}
@@ -259,8 +253,7 @@ export default function GuestGalleryCarousel() {
 
                     {/* Story Paragraph */}
                     <div className="relative pt-4 border-t border-neutral-800">
-                      <Quote className="absolute -top-1.5 -left-2 w-8 h-8 text-neutral-800 opacity-40 shrink-0" />
-                      <p className="text-xs sm:text-sm text-neutral-300 leading-relaxed italic relative z-10 pl-4">
+                      <p className="text-xs sm:text-sm text-neutral-300 leading-relaxed relative z-10">
                         {selectedGuest.story}
                       </p>
                     </div>
